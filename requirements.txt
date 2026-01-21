@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+numpy
+tensorflow
+python-dotenv
+bcrypt
+gTTS
+deep-translator
